@@ -5,11 +5,11 @@ import styles from "@/app/styles/common.module.css"
 
 const Movie = async() => {
 
-    const url = process.env.RAPID_KEY;
-    const options = {
+    const url =process.env.RAPID_KEY;
+const options = {
   method: 'GET',
   headers: {
-    'x-rapidapi-key': '5906ed7a42msh8523c4618b86f53p167f25jsn3591f1ebdb5e',
+    'x-rapidapi-key': '3b0daa8772msha36f9b61f0910fep1cbed2jsn0a70b4e8f39e',
     'x-rapidapi-host': 'netflix54.p.rapidapi.com'
   }
 };
